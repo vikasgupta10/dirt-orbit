@@ -1,0 +1,47 @@
+<!doctype html>
+<html lang="en">
+<head>
+<meta charset="utf-8" />
+<meta name="viewport" content="width=device-width,initial-scale=1,viewport-fit=cover" />
+<meta name="theme-color" content="#cfd2c9" />
+<title>Dirt Orbit</title>
+  <script type="module" crossorigin src="./assets/index-DDpKbaxI.js"></script>
+  <link rel="stylesheet" crossorigin href="./assets/index-C9_LsVUS.css">
+</head>
+<body data-state="loading">
+<canvas id="c" aria-label="Dirt Orbit game"></canvas>
+<div id="load" role="status">Shaping dirt</div>
+
+<div id="hud" aria-hidden="true">
+  <div id="clock"><b id="time">0.00</b><span id="off"></span></div>
+  <div id="lap"><b id="lapn">1</b><span id="lapt">of 3</span></div>
+  <div id="hint"></div>
+</div>
+<div id="pop" aria-live="polite"></div>
+<div id="count"></div>
+
+<main id="title">
+  <h1>Dirt<br />Orbit</h1>
+  <p>Three laps around a very small planet. Every trick takes time off your clock.</p>
+  <button id="play">Ride</button>
+  <dl id="keys">
+    <div><dt>A D or ← →</dt><dd>Steer, spin in the air</dd></div>
+    <div><dt>W S or ↑ ↓</dt><dd>Flip in the air</dd></div>
+    <div><dt>Hold Space</dt><dd>Load up, release at the lip</dd></div>
+    <div><dt>C, R, M</dt><dd>Camera, restart, mute</dd></div>
+  </dl>
+  <p id="best"></p>
+</main>
+
+<section id="result" aria-live="polite">
+  <p id="medal"></p>
+  <h2 id="final"></h2>
+  <dl id="sheet"></dl>
+  <div class="row"><button id="again">Ride again</button><button id="share" class="quiet">Copy result</button></div>
+</section>
+
+<section id="paused"><h2>Paused</h2><button id="resume">Keep riding</button></section>
+
+<div id="touch" aria-hidden="true"><div id="stick"><i></i></div><div id="jump">Hop</div></div>
+</body>
+</html>
